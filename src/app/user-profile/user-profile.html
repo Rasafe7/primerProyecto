@@ -1,6 +1,17 @@
 <h2>Perfil de usuario</h2>
+
 <p>Nombre: {{ nombre }}</p>
 <p>Rol: {{ rol }}</p>
-<p>Estado: {{activo ? 'Activo' : 'Inactivo'}}</p>
 
-<button (click)="toggleEstado()">Cambiar estado</button>
+<p>
+  Estado:
+  @if (activo) {
+    <span [class.activo]="activo">Activo</span>
+  } @else {
+    <span [class.inactivo]="!activo">Inactivo</span>
+  }
+</p>
+
+<button (click)="toggleEstado()">
+  Cambiar estado
+</button>

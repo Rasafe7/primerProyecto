@@ -1,7 +1,23 @@
-<p>listado works!</p>
-<ul>      
-   <button>1</button>
-   <button>2</button>
-   <button>3</button>
-   <button>4</button>
+<h2>Listado de números</h2>
+
+<ul class="lista-numeros">
+  @for (numero of numeros; track numero) {
+    <li>
+      <button
+        type="button"
+        [class.seleccionado]="numero === numeroSeleccionado"
+        (click)="seleccionarNumero(numero)"
+      >
+        {{ numero }}
+      </button>
+    </li>
+  } @empty {
+    <li>No hay números disponibles.</li>
+  }
 </ul>
+
+@if (numeroSeleccionado !== null) {
+  <p>Has seleccionado el número {{ numeroSeleccionado }}.</p>
+} @else {
+  <p>Selecciona un número de la lista.</p>
+}

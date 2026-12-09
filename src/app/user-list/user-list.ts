@@ -9,6 +9,7 @@ export interface Usuario {
 
 @Component({
   selector: 'app-user-list',
+  standalone: true,
   imports: [],
   templateUrl: './user-list.html',
   styleUrl: './user-list.css',
@@ -20,4 +21,8 @@ export class UserList {
     { id: 3, nombre: 'Laura Martínez', rol: 'Usuario', estado: true },
     { id: 4, nombre: 'David López', rol: 'Invitado', estado: false }
   ];
+
+  cambiarEstado(usuario: Usuario): void {
+    usuario.estado = !usuario.estado;
+  }
 }

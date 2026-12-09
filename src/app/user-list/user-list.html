@@ -14,6 +14,9 @@
           <span class="inactivo">Inactivo</span>
         }
       </p>
+      <button type="button" (click)="cambiarEstado(usuario)">
+        Cambiar estado
+      </button>
     </div>
   } @empty {
     <p>No hay usuarios registrados.</p>

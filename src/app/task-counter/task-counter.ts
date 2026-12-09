@@ -1,29 +1,24 @@
 import { Component } from '@angular/core';
 
 @Component({
-  imports: [],
   selector: 'app-task-counter',
-  styleUrl: './task-counter.css',
+  standalone: true,
+  imports: [],
   templateUrl: './task-counter.html',
+  styleUrl: './task-counter.css',
 })
 export class TaskCounter {
+  contador: number = 0;
 
-private contador: number=0;
+  incrementar(): void {
+    this.contador++;
+  }
 
-incrementar(){
-  this.contador++;
-}
+  decrementar(): void {
+    this.contador--;
+  }
 
-decrementar(){
-  this.contador--;
-}
-
-resetear(){
-  this.contador=0;
-}
-
-obtenerValor(){
-  return this.contador;
-}
-
+  resetear(): void {
+    this.contador = 0;
+  }
 }
