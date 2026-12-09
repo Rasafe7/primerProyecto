@@ -1,0 +1,21 @@
+<h2>Lista de Usuarios</h2>
+
+<div class="contenedor-cards">
+  @for (usuario of usuarios; track usuario.id) {
+    <div class="card">
+      <h3>{{ usuario.nombre }}</h3>
+      <p><strong>ID:</strong> {{ usuario.id }}</p>
+      <p><strong>Rol:</strong> {{ usuario.rol }}</p>
+      <p>
+        <strong>Estado:</strong>
+        @if (usuario.estado) {
+          <span class="activo">Activo</span>
+        } @else {
+          <span class="inactivo">Inactivo</span>
+        }
+      </p>
+    </div>
+  } @empty {
+    <p>No hay usuarios registrados.</p>
+  }
+</div>
