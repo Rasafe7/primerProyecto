@@ -1,3 +1,14 @@
-p{
-    color:red;
+.menu {
+  margin-bottom: 1.5rem;
+}
+
+.menu ul {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  padding-left: 1.25rem;
+}
+
+.menu a {
+  color: inherit;
 }

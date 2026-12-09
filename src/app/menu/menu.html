@@ -1,1 +1,21 @@
-<p>menu works!</p>
+<nav class="menu">
+  <button
+    type="button"
+    (click)="alternarMenu()"
+    [attr.aria-expanded]="menuAbierto"
+    aria-controls="opciones-menu"
+  >
+    {{ menuAbierto ? 'Ocultar opciones' : 'Mostrar opciones' }}
+  </button>
+
+  @if (menuAbierto) {
+    <ul id="opciones-menu">
+      <li><a href="#listado">Listado</a></li>
+      <li><a href="#perfil">Perfil</a></li>
+      <li><a href="#contador">Contador</a></li>
+      <li><a href="#usuarios">Usuarios</a></li>
+    </ul>
+  } @else {
+    <p>El menú está cerrado.</p>
+  }
+</nav>
