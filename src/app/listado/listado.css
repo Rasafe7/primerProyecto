@@ -1,0 +1,11 @@
+.lista-numeros {
+  display: flex;
+  gap: 8px;
+  padding: 0;
+  list-style: none;
+}
+
+button.seleccionado {
+  font-weight: bold;
+  outline: 2px solid currentColor;
+}
